@@ -1,4 +1,4 @@
-FROM golang:1.24 as builder
+FROM golang:1.26.12 as builder
 LABEL maintainer="avesha system"
 
 ARG TARGETOS
