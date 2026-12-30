@@ -1,4 +1,4 @@
-FROM golang:1.26.12 as builder
+FROM --platform=$BUILDPLATFORM golang:1.26.12 as builder
 LABEL maintainer="avesha system"
 
 ARG TARGETOS
